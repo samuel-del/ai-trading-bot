@@ -1,0 +1,11 @@
+MetaTrader5
+pandas
+numpy
+matplotlib
+requests
+python-dotenv
+
+# Optional for AI / data science
+scikit-learn
+# Optional for analysis / notebooks
+jupyter
